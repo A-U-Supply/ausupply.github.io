@@ -1,0 +1,16 @@
+{
+  "scale": "Messiaen Mode 4",
+  "root": "C#",
+  "tempo": 100,
+  "description": "In a dystopian future, a lone synthesizer soloist navigates a cave of shattered mirrors, searching for *the weak link necessary* :fog::broken",
+  "chords": [
+    "C#m",
+    "G#m7",
+    "A",
+    "E#dim"
+  ],
+  "melody_instrument": 81,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-11-29"
+}
