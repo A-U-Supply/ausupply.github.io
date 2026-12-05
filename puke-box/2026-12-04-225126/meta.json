@@ -1,0 +1,16 @@
+{
+  "scale": "Nihavend",
+  "root": "F",
+  "tempo": 130,
+  "description": "A film director gets sucked into a vortex of creativity, surrounded by jazz flutes and orchestral swells in a surreal bathroom :tornado::movie",
+  "chords": [
+    "Fm7",
+    "G7",
+    "Am",
+    "Em7"
+  ],
+  "melody_instrument": 73,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-04"
+}
