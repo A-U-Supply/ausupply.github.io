@@ -1,0 +1,16 @@
+{
+  "scale": "Kurdilihicazkar",
+  "root": "A",
+  "tempo": 128,
+  "description": "As I wandered through the NIST labs, I stumbled upon a secret rave where my two dads were DJing on medieval lutes :man",
+  "chords": [
+    "Am",
+    "E7",
+    "Gmaj7",
+    "Cadd9"
+  ],
+  "melody_instrument": 104,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-05"
+}
