@@ -1,0 +1,16 @@
+{
+  "scale": "Phrygian Dominant",
+  "root": "D",
+  "tempo": 130,
+  "description": "In a world where *is* is not *is*, the existential crisis unfolds like a synthesizer solo in a cave :milky",
+  "chords": [
+    "Dm7",
+    "E7",
+    "G7",
+    "Cmaj7"
+  ],
+  "melody_instrument": 81,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-09"
+}
