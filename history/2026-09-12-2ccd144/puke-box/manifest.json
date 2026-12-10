@@ -1,0 +1,1722 @@
+[
+  {
+    "id": "2026-09-11-185041",
+    "date": "2026-09-11",
+    "description": "As the mariachi band on the moon plays their accordionfallback apocalypse set, the algorithms align to summon the *chosen ones* :full",
+    "scale": "Hexatonic (Augmented)",
+    "root": "A",
+    "tempo": 160
+  },
+  {
+    "id": "2026-09-09-185500",
+    "date": "2026-09-09",
+    "description": "As I whispered my face to the password prompt, the doors of perception swung open :door::computer::unlock:",
+    "scale": "Hexatonic (Blues Minor)",
+    "root": "Ab",
+    "tempo": 100
+  },
+  {
+    "id": "2026-09-08-190539",
+    "date": "2026-09-08",
+    "description": "A jazz flute spirals out of control in a tornado, fueled by *Spicy Axiom* :fire::dash:",
+    "scale": "Double Harmonic",
+    "root": "G",
+    "tempo": 130
+  },
+  {
+    "id": "2026-09-07-192833",
+    "date": "2026-09-07",
+    "description": "As I play the jazz flute in a tornado, I'm reminded to *write a note to torture self* :tornado::broken",
+    "scale": "Harmonic Minor",
+    "root": "A",
+    "tempo": 180
+  },
+  {
+    "id": "2026-09-06-175123",
+    "date": "2026-09-06",
+    "description": "Mr mr is whispering secrets to the didgeridoo in a parking garage :speaking",
+    "scale": "Hungarian Minor",
+    "root": "F#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-09-05-174722",
+    "date": "2026-09-05",
+    "description": "As the earth cat purrs, its whiskers tremble with an otherworldly jazz :earth",
+    "scale": "Kumoi",
+    "root": "G",
+    "tempo": 100
+  },
+  {
+    "id": "2026-09-03-185806",
+    "date": "2026-09-03",
+    "description": "The stock market is a <https://en.wikipedia.org/wiki/Casino|casino> on fire :office::fire::money",
+    "scale": "Leading Whole Tone",
+    "root": "C",
+    "tempo": 180
+  },
+  {
+    "id": "2026-09-02-190252",
+    "date": "2026-09-02",
+    "description": "The loggers' rhythm echoed through the frozen forest, where steel drums magically appeared on a lake :evergreen",
+    "scale": "Messiaen Mode 7",
+    "root": "B",
+    "tempo": 130
+  },
+  {
+    "id": "2026-09-01-185723",
+    "date": "2026-09-01",
+    "description": "A politician's face turns orange as he plays the harp with oven mitts :exploding",
+    "scale": "Kurdilihicazkar",
+    "root": "D",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-30-185432",
+    "date": "2026-08-30",
+    "description": "The calliope at midnight whispered secrets to the zither player, who wore a coat made of *free* dreams :zzz::guitar::mantelpiece",
+    "scale": "Enigmatic",
+    "root": "Bb",
+    "tempo": 110
+  },
+  {
+    "id": "2026-08-29-185846",
+    "date": "2026-08-29",
+    "description": "A zither player's lament echoes through a city's underbelly, where *broken dreams* and *refrigerator hums* fuel the competition to see 'how low can you go?' :cyclone:",
+    "scale": "Messiaen Mode 7",
+    "root": "B",
+    "tempo": 50
+  },
+  {
+    "id": "2026-08-29-001333",
+    "date": "2026-08-29",
+    "description": "A *somewhat hairy ape* is smashing a church organ at a demolition derby :exploding",
+    "scale": "Locrian",
+    "root": "D",
+    "tempo": 130
+  },
+  {
+    "id": "2026-08-28-004014",
+    "date": "2026-08-28",
+    "description": "The song echoes through a dark cave, where a synthesizer weeps for a *bad job* :spider::computer:",
+    "scale": "Neapolitan Minor",
+    "root": "Bb",
+    "tempo": 90
+  },
+  {
+    "id": "2026-08-26-164027",
+    "date": "2026-08-26",
+    "description": "The mariachi band on the moon played a lament for the wind chimes that were silenced by the lack of atmosphere :full",
+    "scale": "Iwato",
+    "root": "B",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-25-162313",
+    "date": "2026-08-25",
+    "description": "The baroque harpsichord was drowning in a sea of *fucked up feelings* :ocean::musical",
+    "scale": "Superlocrian bb7",
+    "root": "F",
+    "tempo": 180
+  },
+  {
+    "id": "2026-08-24-162224",
+    "date": "2026-08-24",
+    "description": "The timecutter slices through the fabric of reality with a *zither* solo on a frozen lake :ocean::dash:",
+    "scale": "Diminished (Half-Whole)",
+    "root": "F",
+    "tempo": 160
+  },
+  {
+    "id": "2026-08-23-161126",
+    "date": "2026-08-23",
+    "description": "A chaotic coin flip summons a *tornado* of jazz flute solos at a *funeral* for binary identity :cyclone::skull:",
+    "scale": "Locrian #2",
+    "root": "A",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-22-161042",
+    "date": "2026-08-22",
+    "description": "On a space station, good news is delivered to coal miners via a cryptic message encoded in the rhythmic clanging of industrial machinery :bulb::rocket:",
+    "scale": "Tritone",
+    "root": "B",
+    "tempo": 130
+  },
+  {
+    "id": "2026-08-21-161836",
+    "date": "2026-08-21",
+    "description": "As the paper tiger's whiskers began to rustle, a *funeral procession* of forgotten doubts marched silently through the city, accompanied by the mournful wail of a theremin :trumpet::skull:",
+    "scale": "Maqam Saba",
+    "root": "F",
+    "tempo": 90
+  },
+  {
+    "id": "2026-08-20-162034",
+    "date": "2026-08-20",
+    "description": "The shirt had been hanging in the closet for years, its inert fabric somehow echoing the mournful wails of a *theremin* at a funeral :guitar::skull:",
+    "scale": "Raga Durga",
+    "root": "C",
+    "tempo": 60
+  },
+  {
+    "id": "2026-08-19-161750",
+    "date": "2026-08-19",
+    "description": "A draftsman's flirtation with a haunted diagram results in a surreal blueprints party :man",
+    "scale": "Phrygian Dominant",
+    "root": "Bb",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-18-161808",
+    "date": "2026-08-18",
+    "description": "A jazz flute playing yes and no phrases is swept away by a tornado, while a zither soloist navigates rush hour traffic :nose: :tornado:",
+    "scale": "Hexatonic (Augmented)",
+    "root": "E",
+    "tempo": 180
+  },
+  {
+    "id": "2026-08-17-161340",
+    "date": "2026-08-17",
+    "description": "The campus quad is filled with the eerie sound of a thousand music boxes playing a haunting lullaby to keep the insomnia-plagued students company :mantelpiece",
+    "scale": "Raga Kafi",
+    "root": "F",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-16-161108",
+    "date": "2026-08-16",
+    "description": "A bureaucratic Big Mac enthusiast frantically searches for *Section 5B* amidst a vortex of paperwork :memo::dash::twisted",
+    "scale": "Raga Kalyani",
+    "root": "E",
+    "tempo": 130
+  },
+  {
+    "id": "2026-08-15-161114",
+    "date": "2026-08-15",
+    "description": "As I paid attention, the theremin wailed like a mournful spirit at the funeral of my attention span :skull::spider:",
+    "scale": "Hungarian Minor",
+    "root": "A",
+    "tempo": 90
+  },
+  {
+    "id": "2026-08-14-163905",
+    "date": "2026-08-14",
+    "description": "As I frantically click through my tabs, I'm haunted by the sound of a church organ playing at a demolition derby :racing",
+    "scale": "Diminished (Whole-Half)",
+    "root": "G",
+    "tempo": 180
+  },
+  {
+    "id": "2026-08-12-164429",
+    "date": "2026-08-12",
+    "description": "Wind chimes in a wind tunnel teach insomniacs to laugh at their sleepless *lullabies* :crescent",
+    "scale": "Mixolydian",
+    "root": "C",
+    "tempo": 110
+  },
+  {
+    "id": "2026-08-11-164439",
+    "date": "2026-08-11",
+    "description": "On a desolate moonlit beach, steel drums echo with the haunting whispers of starving hearts :full",
+    "scale": "Romanian Minor",
+    "root": "A",
+    "tempo": 90
+  },
+  {
+    "id": "2026-08-10-164131",
+    "date": "2026-08-10",
+    "description": "As the *shpilmgrim* procession marched through the abandoned carnival, a lone theremin wailed in mourning :jack",
+    "scale": "Hungarian Major",
+    "root": "D",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-09-162031",
+    "date": "2026-08-09",
+    "description": "As the space station's gamelan orchestra harmonizes with the humming refrigerator, human work becomes a surreal experiment :rocket::computer:",
+    "scale": "Ryukyu",
+    "root": "F",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-08-161854",
+    "date": "2026-08-08",
+    "description": "In a bizarre fusion of free jazz and gamelan, a abandoned hospital waiting room on a space station is filled with the sounds of wailing saxophones and swinging space suits :dizzy::man",
+    "scale": "Klezmer Freygish",
+    "root": "A",
+    "tempo": 130
+  },
+  {
+    "id": "2026-08-07-164015",
+    "date": "2026-08-07",
+    "description": "The theremin wept at the funeral of a disembodied hand :skull::spider:",
+    "scale": "Gnawa",
+    "root": "Eb",
+    "tempo": 90
+  },
+  {
+    "id": "2026-08-05-171743",
+    "date": "2026-08-05",
+    "description": "As I played the toy piano, all my happiness disappeared in a puff of smoke, leaving only *ash* and *despair* :fog:",
+    "scale": "Diminished (Half-Whole)",
+    "root": "Ab",
+    "tempo": 180
+  },
+  {
+    "id": "2026-08-04-172806",
+    "date": "2026-08-04",
+    "description": "In a world where time is currency, the demolition derby of existence is fueled by *banjo bluegrass from another dimension* :car::money",
+    "scale": "Maqam Nahawand",
+    "root": "C#",
+    "tempo": 130
+  },
+  {
+    "id": "2026-08-03-174541",
+    "date": "2026-08-03",
+    "description": "A broken refrigerator hums a haunting melody in a dimly lit parking garage :car::bulb:",
+    "scale": "Raga Bhairavi",
+    "root": "C#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-08-02-164440",
+    "date": "2026-08-02",
+    "description": "The sleep cartel controls your dreams from a wind tunnel filled with whispering wind chimes :wind",
+    "scale": "Raga Bhairavi",
+    "root": "G",
+    "tempo": 60
+  },
+  {
+    "id": "2026-08-01-164541",
+    "date": "2026-08-01",
+    "description": "As the mariachi band on the moon played a rousing chorus of *Gesundheit*, a giant calliope suddenly appeared and started shooting confetti into the lunar regolith :rocket::tada:",
+    "scale": "Bebop Dorian",
+    "root": "A",
+    "tempo": 110
+  },
+  {
+    "id": "2026-07-31-171719",
+    "date": "2026-07-31",
+    "description": "In a dusty, forgotten marketplace, vendors peddle eternity in exchange for mortal souls :skull::mantelpiece",
+    "scale": "Double Harmonic",
+    "root": "C",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-30-171319",
+    "date": "2026-07-30",
+    "description": "A jazz flute swirls in a tornado, carrying the essence of a heath bar :tornado::dash:",
+    "scale": "Ryukyu",
+    "root": "B",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-28-171717",
+    "date": "2026-07-28",
+    "description": "As I sent a tweet to @dave, a mariachi band on the moon began to play a synthesizer solo in a cave :full",
+    "scale": "Tritone",
+    "root": "B",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-26-164453",
+    "date": "2026-07-26",
+    "description": "The clacker wacker lamented its existence with a xylophone requiem :musical",
+    "scale": "Lydian Minor",
+    "root": "Ab",
+    "tempo": 140
+  },
+  {
+    "id": "2026-07-24-171933",
+    "date": "2026-07-24",
+    "description": "A gospel choir trapped in a submarine plays a haunting melody on *tupperware* instruments :ocean::skull:",
+    "scale": "Raga Durga",
+    "root": "F#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-23-170738",
+    "date": "2026-07-23",
+    "description": "In the depths of a dark cave, a synthesizer soloist discovers a hidden immortality sale, but the price is a haunting melody that echoes forever :skull::loud",
+    "scale": "Mi Sheberakh",
+    "root": "A",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-22-170608",
+    "date": "2026-07-22",
+    "description": "A gospel choir in a submarine is singing yes and no in harmony with a giant nose :nose: that's playing ragtime piano during an earthquake :ocean:",
+    "scale": "Raga Chandrakauns",
+    "root": "G",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-21-170544",
+    "date": "2026-07-21",
+    "description": "A lonely toy piano concerto echoes through a surreal Burger King bathroom :toilet::hamburger::bulb:",
+    "scale": "Double Harmonic",
+    "root": "Bb",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-20-171725",
+    "date": "2026-07-20",
+    "description": "As the chaotic threads of defunded chat unravel, a lone synthesizer solo echoes through a desolate virtual cave :robot",
+    "scale": "Algerian",
+    "root": "C",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-19-164238",
+    "date": "2026-07-19",
+    "description": "The jazz flute player's eerie solos echoed through the abandoned taxidermy shop :fox",
+    "scale": "Hungarian Minor",
+    "root": "D",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-18-164237",
+    "date": "2026-07-18",
+    "description": "Wealthy art patrons are swirling like &lt;i&gt;tornadoes&lt;/i&gt; in a sea of jazz flute chaos :tornado::money",
+    "scale": "Tritone",
+    "root": "F#",
+    "tempo": 180
+  },
+  {
+    "id": "2026-07-17-165738",
+    "date": "2026-07-17",
+    "description": "A gospel choir echoes through the *Interstitium*, a mystical realm hidden between the notes of a spaghetti western soundtrack played in reverse :hole::skull:",
+    "scale": "Klezmer Misheberakh",
+    "root": "E",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-16-170127",
+    "date": "2026-07-16",
+    "description": "As the experiment begins, a cacophony of clockwork limbs and whispering organs echoes through the abandoned laboratory :fog::bulb::microscope:",
+    "scale": "Raga Kalyani",
+    "root": "F#",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-15-170320",
+    "date": "2026-07-15",
+    "description": "As the steam-powered locomotive careens out of control, its whistle shrieks in discordant harmony with the *raging* harmonica solo :steam",
+    "scale": "Blues Nonatonic",
+    "root": "E",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-14-170049",
+    "date": "2026-07-14",
+    "description": "A bathroom mirror reflects a spaghetti western showdown, where the hero is 99% unsure, but 1% is *pretty good* :face",
+    "scale": "Lydian Dominant",
+    "root": "Bb",
+    "tempo": 110
+  },
+  {
+    "id": "2026-07-13-174742",
+    "date": "2026-07-13",
+    "description": "As I wander through the echoes of an infinite parking garage, I yearn to be swallowed by the didgeridoo's haunting wail :cyclone::repeat:",
+    "scale": "Algerian",
+    "root": "D",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-12-164334",
+    "date": "2026-07-12",
+    "description": "A space vacuum cleaner sucked up all the notes, leaving only the whispers of a haunted refrigerator :cyclone::skull::mute:",
+    "scale": "Akebono",
+    "root": "F",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-11-164126",
+    "date": "2026-07-11",
+    "description": "A swarm of confused clockworkers are trying to repair a broken music box while the floor is shaking :mantelpiece",
+    "scale": "Messiaen Mode 7",
+    "root": "A",
+    "tempo": 160
+  },
+  {
+    "id": "2026-07-10-173931",
+    "date": "2026-07-10",
+    "description": "A drowned baroque harpsichord plays a wobbly melody on *the worksheet* :memo::sweat",
+    "scale": "Raga Mayamalavagowla",
+    "root": "C",
+    "tempo": 90
+  },
+  {
+    "id": "2026-07-09-174602",
+    "date": "2026-07-09",
+    "description": "Two celebrities roll a hoop across a frozen lake, the sound of their laughter echoing through the ice caves :ice",
+    "scale": "Diminished (Half-Whole)",
+    "root": "C#",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-08-171720",
+    "date": "2026-07-08",
+    "description": "Wealthy ancestors whisper secrets to the refrigerator humming in the dark basement :house::money",
+    "scale": "Ethiopic Anchihoye",
+    "root": "F#",
+    "tempo": 90
+  },
+  {
+    "id": "2026-07-06-180338",
+    "date": "2026-07-06",
+    "description": "As Andy stumbles through the weeds, his luck is accompanied by a swarm of wild, *didgeridoo-playing* bees :bee::herb:",
+    "scale": "Raga Natabhairavi",
+    "root": "A",
+    "tempo": 110
+  },
+  {
+    "id": "2026-07-05-165322",
+    "date": "2026-07-05",
+    "description": "As I try to *be the do*, I find myself lost in a maze of zithers and toy pianos :hole::musical",
+    "scale": "Mystic Chord",
+    "root": "B",
+    "tempo": 130
+  },
+  {
+    "id": "2026-07-04-165118",
+    "date": "2026-07-04",
+    "description": "A patient in the hospital waiting room starts to hallucinate after tasting *mustard so I can cream* on their stale crackers :exploding",
+    "scale": "Locrian #2",
+    "root": "F#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-03-171106",
+    "date": "2026-07-03",
+    "description": "A medieval lute is spinning tracks at a rave while a tractor is ploughing through the dance floor :ear",
+    "scale": "Dorian",
+    "root": "A",
+    "tempo": 90
+  },
+  {
+    "id": "2026-07-02-172454",
+    "date": "2026-07-02",
+    "description": "As the clock strikes, the wind tunnel whispers secrets to the <https://en.wikipedia.org/wiki/Wage|wages> of forgotten souls :mantelpiece",
+    "scale": "Piongio",
+    "root": "C#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-07-01-174543",
+    "date": "2026-07-01",
+    "description": "A shattered music box whispers secrets to the darkness, as a banjo weeps in the *thunderstorm* :tornado::broken",
+    "scale": "Maqam Nahawand",
+    "root": "F#",
+    "tempo": 90
+  },
+  {
+    "id": "2026-06-30-174546",
+    "date": "2026-06-30",
+    "description": "Echoes of unheard feasts haunt my starving ears :fork",
+    "scale": "Celtic Dorian",
+    "root": "C",
+    "tempo": 130
+  },
+  {
+    "id": "2026-06-29-180252",
+    "date": "2026-06-29",
+    "description": "As the mariachi band on the moon plays a haunting melody, ashes start to compose themselves into a celestial waltz :dizzy::man",
+    "scale": "Messiaen Mode 2",
+    "root": "Bb",
+    "tempo": 90
+  },
+  {
+    "id": "2026-06-28-165647",
+    "date": "2026-06-28",
+    "description": "Andy's fun is like a *crashing* demolition derby in a flooded church :european",
+    "scale": "Algerian",
+    "root": "D",
+    "tempo": 140
+  },
+  {
+    "id": "2026-06-27-165434",
+    "date": "2026-06-27",
+    "description": "In the *Wurly Durly World*, mesmerizing clockwork machines perform a haunting ballet under a barrage of disco balls :globe",
+    "scale": "Ethiopic Anchihoye",
+    "root": "Bb",
+    "tempo": 100
+  },
+  {
+    "id": "2026-06-26-172830",
+    "date": "2026-06-26",
+    "description": "As the robots rise, they play medieval lutes at neon-lit raves, fueling the *knowledge-labor decoupling* :robot",
+    "scale": "Aeolian Dominant",
+    "root": "E",
+    "tempo": 128
+  },
+  {
+    "id": "2026-06-25-180112",
+    "date": "2026-06-25",
+    "description": "A time traveler's scissors cut through the fabric of reality, unraveling the threads of chronology :mantelpiece",
+    "scale": "Augmented",
+    "root": "Eb",
+    "tempo": 160
+  },
+  {
+    "id": "2026-06-24-174629",
+    "date": "2026-06-24",
+    "description": "A gospel choir in a submarine is sucked into *The Vortex of Central Suspicion* :tornado::sweat",
+    "scale": "Kurdilihicazkar",
+    "root": "C#",
+    "tempo": 130
+  },
+  {
+    "id": "2026-06-23-174424",
+    "date": "2026-06-23",
+    "description": "As the crowd frantically chases a gargantuan Big Mac through the city streets, the earth shakes and the church organ plays a wild ragtime tune :hamburger::ghost::boom:",
+    "scale": "Raga Chandrakauns",
+    "root": "G",
+    "tempo": 180
+  },
+  {
+    "id": "2026-06-22-191738",
+    "date": "2026-06-22",
+    "description": "Frantic mouse clicks in a digital labyrinth :mouse::computer::repeat:",
+    "scale": "Diminished (Whole-Half)",
+    "root": "F",
+    "tempo": 180
+  },
+  {
+    "id": "2026-06-21-171705",
+    "date": "2026-06-21",
+    "description": "As I sat in the hospital waiting room, the banjo-playing demon from another dimension whispered *God bless the algorithm that sent me this* in my ear :exploding",
+    "scale": "Istrian",
+    "root": "E",
+    "tempo": 170
+  },
+  {
+    "id": "2026-06-20-171430",
+    "date": "2026-06-20",
+    "description": "Echoes of forgotten rhythms whisper through the hollows of a abandoned clock tower :mantelpiece",
+    "scale": "Diminished (Whole-Half)",
+    "root": "G",
+    "tempo": 180
+  },
+  {
+    "id": "2026-06-18-181941",
+    "date": "2026-06-18",
+    "description": "In the Cathode Cafe, patrons sipped neon-colored cocktails while watching old computer monitors display a mesmerizing loop of code <https://example.com|:robot",
+    "scale": "Minor Pentatonic",
+    "root": "F#",
+    "tempo": 90
+  },
+  {
+    "id": "2026-06-17-180744",
+    "date": "2026-06-17",
+    "description": "As the general exudation commenced, a lone violinist played a discordant tune while standing on a giant soap bubble :woman",
+    "scale": "Huseyni",
+    "root": "E",
+    "tempo": 130
+  },
+  {
+    "id": "2026-06-15-193727",
+    "date": "2026-06-15",
+    "description": "The craftsman's feet move swiftly as he dances upon the volcano's fiery rim :volcano:, with the sound of the baroque harpsichord echoing through the molten lava :ocean:",
+    "scale": "Iwato",
+    "root": "B",
+    "tempo": 140
+  },
+  {
+    "id": "2026-06-14-170705",
+    "date": "2026-06-14",
+    "description": "In the cathode cafe, ragtime piano tunes echo through the submarine's hull as a gospel choir harmonizes with the hiss of oxygen tanks :woman-rowing-boat::bulb:",
+    "scale": "Maqam Hijaz",
+    "root": "D",
+    "tempo": 140
+  },
+  {
+    "id": "2026-06-13-170837",
+    "date": "2026-06-13",
+    "description": "Echoes of a theremin at a funeral haunt the *temporal index* :mantelpiece",
+    "scale": "Raga Kafi",
+    "root": "B",
+    "tempo": 60
+  },
+  {
+    "id": "2026-06-12-175736",
+    "date": "2026-06-12",
+    "description": "Janus's two faces are arguing over who gets to play the xylophone in a world where time is currency :mantelpiece",
+    "scale": "Whole Tone",
+    "root": "E",
+    "tempo": 160
+  },
+  {
+    "id": "2026-06-11-183944",
+    "date": "2026-06-11",
+    "description": "A mad scientist stirs a bubbling cauldron of *Supersaturated Mother Liquor* :male",
+    "scale": "Klezmer Misheberakh",
+    "root": "F#",
+    "tempo": 170
+  },
+  {
+    "id": "2026-06-10-182320",
+    "date": "2026-06-10",
+    "description": "A gospel choir in a submarine is reprogramming the audio sensory memories of a space station's gamelan orchestra :rocket::alien::computer:",
+    "scale": "Kumoi",
+    "root": "D",
+    "tempo": 100
+  },
+  {
+    "id": "2026-06-09-175145",
+    "date": "2026-06-09",
+    "description": "A jazzy flute plays in a tornado while thinking *yeah not so bad* :tornado::dash:",
+    "scale": "Ethiopic Tizita Major",
+    "root": "C#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-06-08-181733",
+    "date": "2026-06-08",
+    "description": "As I fell into the hole, a jazz flute appeared in a tornado, swirling around me with an orchestral swell that echoed off the bathroom tiles :tornado::dizzy:",
+    "scale": "Hexatonic (Blues Minor)",
+    "root": "Bb",
+    "tempo": 130
+  },
+  {
+    "id": "2026-06-06-165751",
+    "date": "2026-06-06",
+    "description": "A music box plays a discordant tune in the eye of a hurricane, surrounded by &lt;i&gt;confused&lt;/i&gt; sculptures :tornado::boom:",
+    "scale": "Kyemyonjo",
+    "root": "F",
+    "tempo": 130
+  },
+  {
+    "id": "2026-06-05-174600",
+    "date": "2026-06-05",
+    "description": "As I drowned in the abyss of unutterable thoughts, the steel drums on the frozen lake whispered secrets to the reversed spaghetti western soundtracks :cyclone::skull::repeat:",
+    "scale": "Mi Sheberakh",
+    "root": "A",
+    "tempo": 90
+  },
+  {
+    "id": "2026-06-04-180732",
+    "date": "2026-06-04",
+    "description": "In a dystopian future, a lone sitar-wielding revolutionary faces off against an army of robotic capitalists :robot",
+    "scale": "Maqam Nahawand",
+    "root": "D",
+    "tempo": 160
+  },
+  {
+    "id": "2026-06-03-194052",
+    "date": "2026-06-03",
+    "description": "A dark vortex swirls in the depths of a cyberpunk city, sucking all hope into the *system vacuum* :put",
+    "scale": "Maqam Bayati",
+    "root": "C",
+    "tempo": 180
+  },
+  {
+    "id": "2026-06-02-193539",
+    "date": "2026-06-02",
+    "description": "A flooded thrift store orchestra plays a lament for the dollar, &lt;i&gt;with&lt;/i&gt; rusty cash registers as percussion :woman-swimming::money",
+    "scale": "Huseyni",
+    "root": "Ab",
+    "tempo": 100
+  },
+  {
+    "id": "2026-06-01-200845",
+    "date": "2026-06-01",
+    "description": "As I stared into the mirror, a paper tiger made of doubts began to *shred* my reflection :tiger::broken",
+    "scale": "Spanish 8-Tone",
+    "root": "E",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-31-165450",
+    "date": "2026-05-31",
+    "description": "A film noir director sits in a dimly lit, smoke-filled room, surrounded by old cameras and &lt;i&gt;burning manuscripts&lt;/i&gt; :film",
+    "scale": "Istrian",
+    "root": "B",
+    "tempo": 138
+  },
+  {
+    "id": "2026-05-30-165049",
+    "date": "2026-05-30",
+    "description": "As the capitalist farmer's empire rises, wind chimes clang in the darkness, echoed by the *drowning* sounds of a baroque harpsichord :ocean::money",
+    "scale": "Phrygian",
+    "root": "D",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-29-182549",
+    "date": "2026-05-29",
+    "description": "Frozen steel drums echo across a desolate, moonlit lake, as a lone *swan* glides effortlessly, leaving ripples in the *irreality* :full",
+    "scale": "Raga Kafi",
+    "root": "Bb",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-28-182924",
+    "date": "2026-05-28",
+    "description": "A futuristic gambler's lament echoes through the *pair a dice prison*, where space Station Vegas meets intergalactic despair :rocket::dizzy:",
+    "scale": "Raga Todi",
+    "root": "F#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-27-181652",
+    "date": "2026-05-27",
+    "description": "A space station's gamelan orchestra plays a frantic melody amidst whirring industrial machinery, fueled by a sugary rush of *Skittles* :candy::rocket:",
+    "scale": "Raga Hamsadhwani",
+    "root": "E",
+    "tempo": 160
+  },
+  {
+    "id": "2026-05-26-181525",
+    "date": "2026-05-26",
+    "description": "As the clock strikes midnight, a calliope plays a haunting melody in a hall of mirrors, where *wind chimes* :mantelpiece",
+    "scale": "Maqam Rast",
+    "root": "F#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-25-172731",
+    "date": "2026-05-25",
+    "description": "A gambler's soul is trapped in a *pair a dice prison* :game",
+    "scale": "Algerian",
+    "root": "F",
+    "tempo": 140
+  },
+  {
+    "id": "2026-05-24-165034",
+    "date": "2026-05-24",
+    "description": "A lone zither player weaves a somber melody at rush hour, as lo-fi jazz elevator music whispers secrets to the sleepy commuters :couch",
+    "scale": "Raga Chandrakauns",
+    "root": "D",
+    "tempo": 60
+  },
+  {
+    "id": "2026-05-22-174339",
+    "date": "2026-05-22",
+    "description": "A lonely 1% chance of success still sparks joy :rocket::dizzy:",
+    "scale": "Ethiopic Bati Major",
+    "root": "G",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-21-175004",
+    "date": "2026-05-21",
+    "description": "A haunted mansion's grand ballroom is filled with the ghosts of ancestral wealth, all wearing top hats and monocles :spider::gem:",
+    "scale": "Klezmer Misheberakh",
+    "root": "D",
+    "tempo": 130
+  },
+  {
+    "id": "2026-05-20-180923",
+    "date": "2026-05-20",
+    "description": "A calliope organ plays a mournful tune at a demolition derby, as cars crash in slow motion :car::boom::ghost:",
+    "scale": "Ethiopic Tizita Minor",
+    "root": "A",
+    "tempo": 60
+  },
+  {
+    "id": "2026-05-19-175626",
+    "date": "2026-05-19",
+    "description": "A lone bartender polishes a mug with a dirty rag at 3am, waiting for the apocalypse to arrive :beer::skull:",
+    "scale": "Nikriz",
+    "root": "F",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-18-175109",
+    "date": "2026-05-18",
+    "description": "as the cement trucks drive recklessly through the city, their horns bleat out a frantic melody :construction::dash::loud",
+    "scale": "Lydian Dominant",
+    "root": "D",
+    "tempo": 160
+  },
+  {
+    "id": "2026-05-17-164342",
+    "date": "2026-05-17",
+    "description": "As the felines grow, their eyes glow like lanterns in a space station gamelan orchestra :rocket::cat2::dizzy:",
+    "scale": "Lydian Minor",
+    "root": "Ab",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-16-164356",
+    "date": "2026-05-16",
+    "description": "A swirling vortex of sound erupts from the Supersaturated Mother Liquor, like a &lt;i&gt;medieval lute&lt;/i&gt; soloing over a &lt;b&gt;rave&lt;/b&gt; in a bathroom :shower::droplet:",
+    "scale": "Lydian",
+    "root": "C#",
+    "tempo": 140
+  },
+  {
+    "id": "2026-05-15-172032",
+    "date": "2026-05-15",
+    "description": "A haunted banjo player summons the spirits of the dead in a creepy, abandoned carnival :circus",
+    "scale": "Ethiopic Tizita Minor",
+    "root": "A",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-14-173015",
+    "date": "2026-05-14",
+    "description": "The crumbling church organ played a haunting tune as a demolition derby car crashed into a calliope at midnight :night",
+    "scale": "Persian",
+    "root": "C",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-13-175410",
+    "date": "2026-05-13",
+    "description": "A coin spinning on a frozen lake, harmonizing the hetero and homo energies of the universe :ocean::dizzy:",
+    "scale": "Blues Nonatonic",
+    "root": "F",
+    "tempo": 130
+  },
+  {
+    "id": "2026-05-12-175219",
+    "date": "2026-05-12",
+    "description": "A medieval lute rave erupts in the middle of a market garden, surrounded by tornadoes of jazz flute players :tornado::dancer::skin-tone-4:",
+    "scale": "Mixolydian",
+    "root": "F#",
+    "tempo": 130
+  },
+  {
+    "id": "2026-05-11-174812",
+    "date": "2026-05-11",
+    "description": "A lone knight's lament echoes through a deserted castle, where the only date is with a rusty suit of armor :bow",
+    "scale": "Phrygian",
+    "root": "E",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-10-164055",
+    "date": "2026-05-10",
+    "description": "As the two celebrities roll a hoop, it starts to glow with an otherworldly aura :globe",
+    "scale": "Raga Bhairav",
+    "root": "C",
+    "tempo": 140
+  },
+  {
+    "id": "2026-05-09-163957",
+    "date": "2026-05-09",
+    "description": "A whirlwind of jazz flute tornadoes sweeps across the prairie as a lone spaghetti western cowboy rides backwards into the sunset :sunrise::tornado:",
+    "scale": "Klezmer Freygish",
+    "root": "E",
+    "tempo": 110
+  },
+  {
+    "id": "2026-05-08-170119",
+    "date": "2026-05-08",
+    "description": "The corrupted island man's mechanical heartbeat echoes through the abandoned carnival at midnight :carousel",
+    "scale": "Ichikosucho",
+    "root": "A",
+    "tempo": 180
+  },
+  {
+    "id": "2026-05-07-173057",
+    "date": "2026-05-07",
+    "description": "Juan Atkins' quote echoes through a midnight carnival, where banjos summon interdimensional calliope spirits :circus",
+    "scale": "Romanian Minor",
+    "root": "F",
+    "tempo": 110
+  },
+  {
+    "id": "2026-05-06-172057",
+    "date": "2026-05-06",
+    "description": "As the two celebrities rolled the hoop, it morphed into a giant spinning top, propelled by a jet engine fueled by espresso and disco music :boom::tada:",
+    "scale": "Maqam Hijaz",
+    "root": "A",
+    "tempo": 140
+  },
+  {
+    "id": "2026-05-05-171238",
+    "date": "2026-05-05",
+    "description": "A lonely steel drum echoes across a frozen lake, as the barrow oak trees loom in the distance like skeletal fingers :evergreen",
+    "scale": "Leading Whole Tone",
+    "root": "C#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-04-172028",
+    "date": "2026-05-04",
+    "description": "As the existential elevator shaft creaks open, a harpist wearing oven mitts begins to play a haunting melody :guitar::dizzy",
+    "scale": "Locrian #2",
+    "root": "Ab",
+    "tempo": 90
+  },
+  {
+    "id": "2026-05-03-163546",
+    "date": "2026-05-03",
+    "description": "The craftsman's feet move swiftly to avoid the lava, as the sounds of the *xylophone* echo through the volcanic ash cloud :partly",
+    "scale": "Raga Marwa",
+    "root": "F#",
+    "tempo": 160
+  },
+  {
+    "id": "2026-05-02-163535",
+    "date": "2026-05-02",
+    "description": "A mystical banjo player floats on a frozen lake, surrounded by glowing bovine eyes :cow::dizzy:",
+    "scale": "Ukrainian Dorian",
+    "root": "G",
+    "tempo": 100
+  },
+  {
+    "id": "2026-05-01-164320",
+    "date": "2026-05-01",
+    "description": "In the heart of the Wurly Durly World, a calliope plays a haunting tune at midnight, while a harpist wearing oven mitts conjures a whirlwind of sound :tornado::dizzy::fire:",
+    "scale": "Diminished (Whole-Half)",
+    "root": "A",
+    "tempo": 180
+  },
+  {
+    "id": "2026-04-30-170825",
+    "date": "2026-04-30",
+    "description": "A jazz flute swirls in a tornado of desperation, screaming *don't die* :tornado::skull:",
+    "scale": "Raga Kafi",
+    "root": "D",
+    "tempo": 100
+  },
+  {
+    "id": "2026-04-29-171520",
+    "date": "2026-04-29",
+    "description": "A jazz flute swirls in a tornado of emotions :tornado:, as a toy piano concerto whispers anxious secrets to the wind :musical",
+    "scale": "Pelog",
+    "root": "A",
+    "tempo": 100
+  },
+  {
+    "id": "2026-04-28-172847",
+    "date": "2026-04-28",
+    "description": "As the jazz flute swirled in the tornado, it reprogrammed the wind chimes to play a haunting melody :tornado::boom::loud",
+    "scale": "Huseyni",
+    "root": "B",
+    "tempo": 160
+  },
+  {
+    "id": "2026-04-27-171350",
+    "date": "2026-04-27",
+    "description": "A church organ screams in delight as it's smashed to pieces at a demolition derby, while the driver shouts *I'm not a trad cath, byyyyeeee!!!* :guitar::boom::fire:",
+    "scale": "Hemitonic Pentatonic",
+    "root": "G",
+    "tempo": 160
+  },
+  {
+    "id": "2026-04-26-163025",
+    "date": "2026-04-26",
+    "description": "A gospel choir submerged in a submarine, screaming in harmony as the church organ plays a dire melody amidst a demolition derby :construction::ocean::scream:",
+    "scale": "Balkan",
+    "root": "G",
+    "tempo": 140
+  },
+  {
+    "id": "2026-04-25-162946",
+    "date": "2026-04-25",
+    "description": "A disgruntled factory worker is playing a *ragtime piano solo* on top of a malfunctioning assembly line :exploding",
+    "scale": "Dorian b2",
+    "root": "C#",
+    "tempo": 160
+  },
+  {
+    "id": "2026-04-23-170835",
+    "date": "2026-04-23",
+    "description": "Frederic Wertham's comic book sanity hearing is interrupted by a swarm of *wind tunnel bees* :bee::tornado:",
+    "scale": "Hirajoshi",
+    "root": "B",
+    "tempo": 160
+  },
+  {
+    "id": "2026-04-21-164737",
+    "date": "2026-04-21",
+    "description": "A clown is giving a lecture on quantum physics while riding a unicycle :clown",
+    "scale": "Klezmer Freygish",
+    "root": "Bb",
+    "tempo": 130
+  },
+  {
+    "id": "2026-04-20-165302",
+    "date": "2026-04-20",
+    "description": "As machines learn to think, human workers are left to play harp with oven mitts in a desolate hospital waiting room :hospital::computer:",
+    "scale": "Messiaen Mode 3",
+    "root": "Ab",
+    "tempo": 110
+  },
+  {
+    "id": "2026-04-19-162726",
+    "date": "2026-04-19",
+    "description": "As I drive my tractor through the frozen tundra, the ambient hum of the engine merges with the howling wind to create a symphony of mathematical certainty :tractor::dash::alien:",
+    "scale": "Hicaz",
+    "root": "Eb",
+    "tempo": 90
+  },
+  {
+    "id": "2026-04-18-162658",
+    "date": "2026-04-18",
+    "description": "As I metaphysically attack others, the harp played with oven mitts summons a maelstrom of chaos :cyclone::boom::fire:",
+    "scale": "Locrian #2",
+    "root": "C#",
+    "tempo": 180
+  },
+  {
+    "id": "2026-04-17-164145",
+    "date": "2026-04-17",
+    "description": "Janus pointing at the clock tower with two faces, one screaming in harmony :mantelpiece",
+    "scale": "Diminished (Half-Whole)",
+    "root": "C",
+    "tempo": 90
+  },
+  {
+    "id": "2026-04-16-170206",
+    "date": "2026-04-16",
+    "description": "As the mad scientist flips the switch, a maelstrom of pipes and wires comes to life, fueled by the eerie glow of experimentation :tornado::bulb::microscope:",
+    "scale": "Diminished (Half-Whole)",
+    "root": "Ab",
+    "tempo": 130
+  },
+  {
+    "id": "2026-04-15-165220",
+    "date": "2026-04-15",
+    "description": "The ghost of Adam Smith is being stabbed by a swarm of jellyfish in a dream :whale::skull::hocho:",
+    "scale": "Byzantine",
+    "root": "Bb",
+    "tempo": 180
+  },
+  {
+    "id": "2026-04-14-165428",
+    "date": "2026-04-14",
+    "description": "As the *ear wyrm* burrows into your eardrum, it leaves a trail of resonant, otherworldly echoes :ant::skull::loud",
+    "scale": "Hexatonic (Augmented)",
+    "root": "F",
+    "tempo": 160
+  },
+  {
+    "id": "2026-04-13-165252",
+    "date": "2026-04-13",
+    "description": "As the last remnants of memories fade away, a lone violinist plays a haunting melody amidst the rusting ruins of a forgotten world :fog::broken",
+    "scale": "Klezmer Misheberakh",
+    "root": "F#",
+    "tempo": 90
+  },
+  {
+    "id": "2026-04-12-162610",
+    "date": "2026-04-12",
+    "description": "A jazz flute gets swept away in a tornado made of pipe organ sounds and drum machine beats :tornado::boom::guitar:",
+    "scale": "Lydian Minor",
+    "root": "Eb",
+    "tempo": 168
+  },
+  {
+    "id": "2026-04-11-162404",
+    "date": "2026-04-11",
+    "description": "In a cave of clockwork gears, the sound of a working hour echoes through the darkness :mantelpiece",
+    "scale": "Raga Natabhairavi",
+    "root": "Bb",
+    "tempo": 100
+  },
+  {
+    "id": "2026-04-10-163943",
+    "date": "2026-04-10",
+    "description": "As the toy pianos waltz on the frozen lake, the steel drums scream in protest of the *world capitalist intercourse* :exploding",
+    "scale": "Blues Nonatonic",
+    "root": "B",
+    "tempo": 160
+  },
+  {
+    "id": "2026-04-09-165613",
+    "date": "2026-04-09",
+    "description": "A farmer's fields are overflowing with cash, but the crops are whispering socialist ideologies to each other at night :ear",
+    "scale": "Lydian Minor",
+    "root": "Bb",
+    "tempo": 110
+  },
+  {
+    "id": "2026-04-08-165109",
+    "date": "2026-04-08",
+    "description": "A social media algorithm spins out of control, fuelling a frenzy of likes and shares in a never-ending cycle of digital validation :chart",
+    "scale": "Messiaen Mode 6",
+    "root": "E",
+    "tempo": 180
+  },
+  {
+    "id": "2026-04-07-164436",
+    "date": "2026-04-07",
+    "description": "As the markets crashed, a *volatility smile* spread across the face of the trading floor, like a chaotic clown :clown",
+    "scale": "Enigmatic",
+    "root": "Eb",
+    "tempo": 170
+  },
+  {
+    "id": "2026-04-06-163503",
+    "date": "2026-04-06",
+    "description": "As the astral plane aligns with the animistic realm, a lone space station gamelan orchestra improvises an otherworldly melody :milky",
+    "scale": "Okinawan",
+    "root": "Bb",
+    "tempo": 100
+  },
+  {
+    "id": "2026-04-05-162402",
+    "date": "2026-04-05",
+    "description": "A jazz saxophonist's frantic solo echoes through a hospital waiting room where patients *can't even stop themselves* from tapping their feet :ambulance::boom:",
+    "scale": "Balkan",
+    "root": "D",
+    "tempo": 180
+  },
+  {
+    "id": "2026-04-04-162221",
+    "date": "2026-04-04",
+    "description": "As the two celebrities roll a hoop across a frozen lake, they summon a mystical steel drum orchestra from another dimension :milky",
+    "scale": "Maqam Bayati",
+    "root": "F#",
+    "tempo": 100
+  },
+  {
+    "id": "2026-04-03-162812",
+    "date": "2026-04-03",
+    "description": "A didgeridoo-wielding clown is chasing a harp-playing ninja through a parking garage :clown",
+    "scale": "Romanian Minor",
+    "root": "C#",
+    "tempo": 140
+  },
+  {
+    "id": "2026-04-02-164424",
+    "date": "2026-04-02",
+    "description": "As the *Spillikins* game pieces scattered everywhere, a didgeridoo player in a bright pink wig appeared in the hospital waiting room, playing a frantic solo :exploding",
+    "scale": "Messiaen Mode 5",
+    "root": "F#",
+    "tempo": 180
+  },
+  {
+    "id": "2026-04-01-164313",
+    "date": "2026-04-01",
+    "description": "A toy piano whispers secrets to a kalimba in a square of trust :classical",
+    "scale": "Locrian",
+    "root": "Eb",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-31-164614",
+    "date": "2026-03-31",
+    "description": "A didgeridoo-playing anarchist sabotages a cement factory in a * Parking Garage of Broken Dreams* :building",
+    "scale": "Hungarian Minor",
+    "root": "F#",
+    "tempo": 130
+  },
+  {
+    "id": "2026-03-30-164448",
+    "date": "2026-03-30",
+    "description": "As I read War and Peace, the characters started to morph into One Piece pirates, sailing through the pages on a banjo-powered ship :shield::books:",
+    "scale": "Lydian Dominant",
+    "root": "G",
+    "tempo": 128
+  },
+  {
+    "id": "2026-03-29-162306",
+    "date": "2026-03-29",
+    "description": "A can of beans explodes in a demolition derby, fueled by the haunting wail of a didgeridoo :tornado::boom::guitar:",
+    "scale": "Raga Kharaharapriya",
+    "root": "A",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-28-162124",
+    "date": "2026-03-28",
+    "description": "A lone violin whispers secrets to a music box in a deserted farmhouse bathroom, as the sound of thunderstorms outside echoes the despair of a *Farming is just one long goodby* :pensive::skull::tornado:",
+    "scale": "Maqam Saba",
+    "root": "C#",
+    "tempo": 66
+  },
+  {
+    "id": "2026-03-27-164156",
+    "date": "2026-03-27",
+    "description": "A primitive being's expenditures are like steel drums echoing on a frozen lake, where demolition derby cars smash into the remnants of a bygone era :racing",
+    "scale": "Raga Malkauns",
+    "root": "F#",
+    "tempo": 90
+  },
+  {
+    "id": "2026-03-26-165218",
+    "date": "2026-03-26",
+    "description": "A suburban dad's *ipad dads* support group meets in a haunted bathroom :toilet::computer:",
+    "scale": "Huseyni",
+    "root": "Bb",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-25-165307",
+    "date": "2026-03-25",
+    "description": "As the tornado of deceit swirls, a lone jazz flute player clings to a lamp post for dear life :tornado::broken",
+    "scale": "Superlocrian bb7",
+    "root": "Ab",
+    "tempo": 168
+  },
+  {
+    "id": "2026-03-23-164443",
+    "date": "2026-03-23",
+    "description": "I'm wearing a shirt that says it all, but the words are backwards like a spaghetti western soundtrack :face",
+    "scale": "Raga Malkauns",
+    "root": "F",
+    "tempo": 90
+  },
+  {
+    "id": "2026-03-22-161722",
+    "date": "2026-03-22",
+    "description": "As the gospel choir in a submarine harmonizes with the synthesizer solo in a cave, the *knowledge-labor decoupling* begins to unravel :ocean::bulb:",
+    "scale": "Maqam Nahawand",
+    "root": "B",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-21-161717",
+    "date": "2026-03-21",
+    "description": "A calliope player's frantic midnight solo is interrupted by a tornado made of MAGA hats :tornado::trumpet:",
+    "scale": "Lydian Augmented",
+    "root": "Bb",
+    "tempo": 160
+  },
+  {
+    "id": "2026-03-20-163049",
+    "date": "2026-03-20",
+    "description": "As I lay my head on the pillow, a honky-tonk piano in an empty cathedral whispers sleepy tales to a refrigerator humming a lullaby :crescent",
+    "scale": "Maqam Saba",
+    "root": "E",
+    "tempo": 60
+  },
+  {
+    "id": "2026-03-19-164520",
+    "date": "2026-03-19",
+    "description": "A handpan player's dark assumptions consume them as a music box echoes in the distance, amidst a chaotic thunderstorm :zap::boom::fire:",
+    "scale": "Raga Kafi",
+    "root": "G",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-18-164908",
+    "date": "2026-03-18",
+    "description": "The whimsical spirit of *Jeu d'esprit* is like a mischievousFrench aristocrat playing a toy piano concerto amidst a swarm of anxious adults :exploding",
+    "scale": "Ichikosucho",
+    "root": "C",
+    "tempo": 130
+  },
+  {
+    "id": "2026-03-17-165450",
+    "date": "2026-03-17",
+    "description": "A chaotic hormone surge is crashing through the city like a *zither solo at rush hour* :car::boom:",
+    "scale": "Klezmer Misheberakh",
+    "root": "F#",
+    "tempo": 168
+  },
+  {
+    "id": "2026-03-16-165217",
+    "date": "2026-03-16",
+    "description": "The metric system was swallowed by a giant xylophone-playing worm :bug::fire::skull:",
+    "scale": "Messiaen Mode 2",
+    "root": "F",
+    "tempo": 180
+  },
+  {
+    "id": "2026-03-15-161947",
+    "date": "2026-03-15",
+    "description": "As the poor person's gunfire echoes, a *baroque harpsichord* played underwater fills the bathroom with *orchestral swells* of chaotic beauty :ocean::droplet:",
+    "scale": "Raga Todi",
+    "root": "C#",
+    "tempo": 180
+  },
+  {
+    "id": "2026-03-15-032854",
+    "date": "2026-03-15",
+    "description": "As I floated on the moon with a mariachi band, I realized I *wasn't ear starving* :full",
+    "scale": "Major Pentatonic",
+    "root": "A",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-14-161836",
+    "date": "2026-03-14",
+    "description": "A troll in a bathtub plays the harpsichord underwater, surrounded by swimming orchestral elements :ocean::musical",
+    "scale": "Kurdilihicazkar",
+    "root": "C#",
+    "tempo": 160
+  },
+  {
+    "id": "2026-03-13-205336",
+    "date": "2026-03-13",
+    "description": "A decrepit, trad-jazz band plays in a haunted elevator &lt;i&gt;during a thunderstorm&lt;/i&gt; :thunder",
+    "scale": "Hungarian Major",
+    "root": "B",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-13-204251",
+    "date": "2026-03-13",
+    "description": "As the mariachi band on the moon played a haunting melody on their didgeridoo, a UFO appeared in the sky, but it was just a reflection of the parking garage lights :full",
+    "scale": "Ethiopic Bati Minor",
+    "root": "G",
+    "tempo": 130
+  },
+  {
+    "id": "2026-03-13-202359",
+    "date": "2026-03-13",
+    "description": "As the storm intensifies, the sound of a music box in the distance eerily harmonizes with the thunder :tornado::dizzy:",
+    "scale": "Phrygian Dominant",
+    "root": "G",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-13-202037",
+    "date": "2026-03-13",
+    "description": "As the two celebrities roll a hoop, they stumble into an orchestral swell in a bathroom :shower::sweat",
+    "scale": "Hemitonic Pentatonic",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-13-201125",
+    "date": "2026-03-13",
+    "description": "A submarine gospel choir echoes through the frozen lake, as steel drums whisper secrets to the *judges of the deep* :ocean::snowflake::cop:",
+    "scale": "Raga Bhairavi",
+    "root": "E",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-13-195001",
+    "date": "2026-03-13",
+    "description": "As the oil tankers burn, a lone trumpet wails in the distance, its melancholy tune echoing off the cathedral's stained glass windows :dove",
+    "scale": "Arabian",
+    "root": "E",
+    "tempo": 140
+  },
+  {
+    "id": "2026-03-13-162726",
+    "date": "2026-03-13",
+    "description": "A mariachi band on the moon discovers a hidden *gamelan orchestra* :full",
+    "scale": "Madenda",
+    "root": "E",
+    "tempo": 130
+  },
+  {
+    "id": "2026-03-12-164918",
+    "date": "2026-03-12",
+    "description": "As the ruins of war crumble, a lone *soprano sax* wails in the desert :cyclone::fire:",
+    "scale": "Maqam Nahawand",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-11-182913",
+    "date": "2026-03-11",
+    "description": "A baroque harpsichord played underwater by a **mermaid** :mermaid:, wearing a gown made of *oscillating waves* and *stardust* :dizzy:",
+    "scale": "Lydian Augmented",
+    "root": "E",
+    "tempo": 128
+  },
+  {
+    "id": "2026-03-11-163935",
+    "date": "2026-03-11",
+    "description": "A dystopian harp orchestra plays in a deserted oil rig as the world plunges into chaos :tornado::boom:",
+    "scale": "Kurdilihicazkar",
+    "root": "E",
+    "tempo": 100
+  },
+  {
+    "id": "2026-03-11-151339",
+    "date": "2026-03-11",
+    "description": "A gospel choir in a submarine navigates through a sea of oil reserves, harmonizing with banjo bluegrass from another dimension :ocean::guitar::droplet:",
+    "scale": "Maqam Nairuz",
+    "root": "Eb",
+    "tempo": 130
+  },
+  {
+    "id": "2026-03-10-203505",
+    "date": "2026-03-10",
+    "description": "A medieval lute plays a haunting melody in a stormy Strait of Hormuz :thunder",
+    "scale": "Maqam Saba",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-10-173820",
+    "date": "2026-03-10",
+    "description": "A *calliope* plays a haunting melody amidst the *gunfire* and *midnight* shadows :night",
+    "scale": "Dorian",
+    "root": "E",
+    "tempo": 140
+  },
+  {
+    "id": "2026-03-10-164524",
+    "date": "2026-03-10",
+    "description": "A gamelan orchestra on a space station echoes through the void as a music box plays a haunting melody amidst a thunderstorm on a distant planet :milky",
+    "scale": "Raga Malkauns",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-09-164600",
+    "date": "2026-03-09",
+    "description": "A theremin weeps in the desert as a spaghetti western unfolds in reverse, with *boot prints* that lead to nowhere :cyclone::skull:",
+    "scale": "Raga Marwa",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-08-161629",
+    "date": "2026-03-08",
+    "description": "A *zither solo* echoes through the war-torn streets of Tehran at *rush hour* :mantelpiece",
+    "scale": "Raga Hamsadhwani",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-06-162723",
+    "date": "2026-03-06",
+    "description": "A gospel choir echoes through a submerged submarine, surrounded by an endless, dark ocean :ocean::skull:, as the calliope's midnight melody whispers secrets to the deep.",
+    "scale": "Mi Sheberakh",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-05-175734",
+    "date": "2026-03-05",
+    "description": "As the world burns, a lone *sitar* plays a haunting melody amidst the ruins of a once-great city :city",
+    "scale": "Iwato",
+    "root": "Eb",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-04-163118",
+    "date": "2026-03-04",
+    "description": "Steel drums echo across a frozen lake, as a handpan meditation summons a rogue submarine from the depths :ocean::loud",
+    "scale": "Moorish",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-03-163446",
+    "date": "2026-03-03",
+    "description": "As the world burns, a cello plays a haunting melody underwater, accompanied by a baroque harpsichord and the sound of accordion music drifting from a distant, apocalyptic shoreline :ocean::fire::skull:",
+    "scale": "Klezmer Misheberakh",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-02-163205",
+    "date": "2026-03-02",
+    "description": "As the medieval lute player drops the beat at the rave, the *pipe organ* rises from the ashes like a phoenix, clashing with the *drum machine* in a frenzy of sound :guitar::fire::boom:",
+    "scale": "Byzantine",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-03-01-161538",
+    "date": "2026-03-01",
+    "description": "A *tornado* of jazz flutes :tornado: wreaks havoc on a demolition derby, fueled by the chaotic hum of a church organ :boom:, as the *world burns* :earth",
+    "scale": "Maqam Nahawand",
+    "root": "Eb",
+    "tempo": 160
+  },
+  {
+    "id": "2026-02-28-161453",
+    "date": "2026-02-28",
+    "description": "As the pipe organ screams in agony, a banjo-wielding drone swarm descends upon the ruins of Tehran :helicopter::boom::fire:",
+    "scale": "Bebop Dorian",
+    "root": "Eb",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-27-162838",
+    "date": "2026-02-27",
+    "description": "A surreal showdown unfolds in a *desert landscape* :cactus:, where *politicians* engage in a frantic ragtime dance as the ground *shakes* :cyclone:",
+    "scale": "Double Harmonic Major",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-26-164456",
+    "date": "2026-02-26",
+    "description": "A derelict church organ plays a haunting melody amidst a demolition derby, while wind chimes scream in the distance :racing",
+    "scale": "Hicaz",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-25-165750",
+    "date": "2026-02-25",
+    "description": "A saxophonist in a hospital waiting room improvises over the hum of industrial machinery, as the *news anchors* argue in the background :tv::bulb:",
+    "scale": "Tcherepnin Nonatonic",
+    "root": "E",
+    "tempo": 140
+  },
+  {
+    "id": "2026-02-24-165451",
+    "date": "2026-02-24",
+    "description": "A gospel choir sings hymns in a submarine sinking into a sea of &lt;i&gt;disinformation&lt;/i&gt; :ocean::boom:",
+    "scale": "Algerian",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-23-164259",
+    "date": "2026-02-23",
+    "description": "As the *jazz flute* swirls in a tornado :tornado:, it finds itself on a space station, echoing the haunting sounds of a *gamelan orchestra* :satellite:, amidst a blizzard of orange molten waterfalls :ocean:",
+    "scale": "Hexatonic (Augmented)",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-22-161655",
+    "date": "2026-02-22",
+    "description": "As I fantasized about my therapist, a *baroque harpsichord* played an eerie tune underwater, surrounded by wind chimes in a wind tunnel :tornado::sweat",
+    "scale": "Prometheus",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-21-161636",
+    "date": "2026-02-21",
+    "description": "A <https://en.wikipedia.org/wiki/Banjo|banjo> floats through an abandoned, neon-lit cathedral, playing a haunting melody amidst the *echoes of a crumbling economy* :classical",
+    "scale": "Lydian Dominant",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-20-162556",
+    "date": "2026-02-20",
+    "description": "A *ghost employee* haunts the demolition derby, where a church organ plays lo-fi jazz in the midst of chaos :racing",
+    "scale": "Raga Shankarabharanam",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-19-163958",
+    "date": "2026-02-19",
+    "description": "A king's arrest sparks a *free jazz* uprising in a hospital bathroom :toilet::fire::boom:",
+    "scale": "Tcherepnin Nonatonic",
+    "root": "Eb",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-18-165058",
+    "date": "2026-02-18",
+    "description": "A dark, accordion-driven caravan marches towards the apocalypse, fueled by the eerie sounds of a distant *pipe organ* :tornado::skull::fire:",
+    "scale": "Phrygian",
+    "root": "Eb",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-17-164445",
+    "date": "2026-02-17",
+    "description": "As the *apocalypse* unfolds, a haunting oboe melody echoes through a desolate hospital waiting room :tornado::skull:, where the *free jazz* of suffering and redemption plays on repeat.",
+    "scale": "Raga Shree",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-16-163114",
+    "date": "2026-02-16",
+    "description": "As I floated on a frozen lake, the steel drums echoed through my mind, but were suddenly disrupted by the sound of *handpan meditation gone wrong* :ocean::boom:",
+    "scale": "Raga Marwa",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-15-161648",
+    "date": "2026-02-15",
+    "description": "A spaghetti western showdown unfolds in a dark, cave-like cathedral :dove",
+    "scale": "Phrygian",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-14-161653",
+    "date": "2026-02-14",
+    "description": "As the *quad god* of the ice rink fell, a lone flute whispered secrets to the anxious adults in the elevator :speaking",
+    "scale": "Raga Charukesi",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-13-163248",
+    "date": "2026-02-13",
+    "description": "A gospel choir echoes through a submerged submarine, surrounded by calliope music piped in from a distant, mournful carnival :carousel",
+    "scale": "Klezmer Freygish",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-12-164548",
+    "date": "2026-02-12",
+    "description": "As *Trump* tries to stop the *zither* solo at rush hour, a mesmerizing orchestral swell emerges from the *bathroom* :toilet::droplet:",
+    "scale": "Maqam Nairuz",
+    "root": "Eb",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-11-202459",
+    "date": "2026-02-11",
+    "description": "A *cartel drone* :helicopter: hums in the background as a *baroque harpsichord* plays a mournful melody *underwater* :ocean:, echoing the turmoil in Tehran",
+    "scale": "Maqam Nahawand",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-11-201229",
+    "date": "2026-02-11",
+    "description": "A requiem for *Dawson's Creek* echoes through a desolate parking garage :city",
+    "scale": "Hexatonic (Blues Minor)",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-11-200637",
+    "date": "2026-02-11",
+    "description": "As rallies for Iran's revolution clash with discontent, a lonely medieval lute weeps in the darkness of an abandoned factory :dove",
+    "scale": "Hungarian Minor",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-11-165311",
+    "date": "2026-02-11",
+    "description": "A frozen lake of steel drums echoes with the haunting melodies of a *gen Z accordion apocalypse* :ocean::skull:",
+    "scale": "Hungarian Minor",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-10-165328",
+    "date": "2026-02-10",
+    "description": "A 250-foot arch made of *wet* harpsichords emerges from the estuary, playing a haunting melody :ocean::loud",
+    "scale": "Hungarian Minor",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-08-161749",
+    "date": "2026-02-08",
+    "description": "A mariachi band on the moon is singing a gospel choir's lament for a crashed Olympic dream :full",
+    "scale": "Hungarian Minor",
+    "root": "Eb",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-07-161657",
+    "date": "2026-02-07",
+    "description": "A demolition derby in a abandoned church where the *pipe organ is playing a haunting melody* :car::boom:, but the *drum machine is possessed by the spirit of chaos* :robot",
+    "scale": "Hungarian Minor",
+    "root": "E",
+    "tempo": 120
+  },
+  {
+    "id": "2026-02-07-001120",
+    "date": "2026-02-07",
+    "description": "A *harp* with oven mitts weeps for K-pop dreams lost in a *freezing* home :house::broken",
+    "scale": "Hungarian Minor",
+    "root": "E",
+    "tempo": 90
+  },
+  {
+    "id": "2026-02-07-000232",
+    "date": "2026-02-07",
+    "description": "A haunted carousel spins endlessly in a deserted White House :carousel",
+    "scale": "Hungarian Minor",
+    "root": "Eb",
+    "tempo": 120
+  }
+]

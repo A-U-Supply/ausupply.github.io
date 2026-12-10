@@ -1,0 +1,16 @@
+{
+  "scale": "Raga Malkauns",
+  "root": "Ab",
+  "tempo": 100,
+  "description": "As the handpan meditation circle descended into chaos, a lone harpist played a haunting melody with oven mitts :exploding",
+  "chords": [
+    "Abm",
+    "Cbmaj7",
+    "Eb7",
+    "Gbmaj7"
+  ],
+  "melody_instrument": 46,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-03"
+}

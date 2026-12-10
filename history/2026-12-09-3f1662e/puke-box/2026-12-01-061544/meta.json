@@ -1,0 +1,16 @@
+{
+  "scale": "Lydian",
+  "root": "F#",
+  "tempo": 110,
+  "description": "A dog's refined palate is matched only by its owner's questionable fashion sense :dog::tophat:",
+  "chords": [
+    "F#m",
+    "C#m7",
+    "G#m7",
+    "D#maj7"
+  ],
+  "melody_instrument": 73,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-01"
+}
