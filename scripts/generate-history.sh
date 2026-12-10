@@ -47,6 +47,7 @@ EXCLUDE_PATTERNS=(
     "surreal-prompt-bot/"
     "README.md"
     "package.json"
+    "package-lock.json"
     "CNAME"
     ".gitignore"
     "img/"
