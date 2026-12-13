@@ -1,0 +1,16 @@
+{
+  "scale": "Dorian b2",
+  "root": "A",
+  "tempo": 100,
+  "description": "A bare awk silence falls over the city as a lone zither player shreds at rush hour :moyai::skull:",
+  "chords": [
+    "Am",
+    "Dm7",
+    "G7",
+    "Cmaj7"
+  ],
+  "melody_instrument": 107,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-13"
+}
