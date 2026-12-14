@@ -1,0 +1,16 @@
+{
+  "scale": "Pelog",
+  "root": "Eb",
+  "tempo": 100,
+  "description": "A wise bald man whispers secrets to his bearded friend in a mystical forest :deciduous",
+  "chords": [
+    "Eb5",
+    "Bb5",
+    "Ab5",
+    "Db5"
+  ],
+  "melody_instrument": 71,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-14"
+}
