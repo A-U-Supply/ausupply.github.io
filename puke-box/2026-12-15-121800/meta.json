@@ -1,0 +1,16 @@
+{
+  "scale": "Raga Shankarabharanam",
+  "root": "E",
+  "tempo": 100,
+  "description": "As the mariachi band played a funeral march on the moon, a lone theremin wailed in harmony :full",
+  "chords": [
+    "Em",
+    "B7",
+    "G#m",
+    "C#m"
+  ],
+  "melody_instrument": 80,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-15"
+}
