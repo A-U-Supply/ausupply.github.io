@@ -1,0 +1,16 @@
+{
+  "scale": "Diminished (Half-Whole)",
+  "root": "Ab",
+  "tempo": 100,
+  "description": "As I became whatever a leaf blower isn't, I found myself surrounded by a swarm of &lt;<https://en.wikipedia.org/wiki/Nightmare%7Csurreal]> mariachi-playing leaf creatures :full",
+  "chords": [
+    "Abm7",
+    "Cbmaj7",
+    "Eb7",
+    "Gbdim"
+  ],
+  "melody_instrument": 80,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-16"
+}
