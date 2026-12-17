@@ -1,0 +1,16 @@
+{
+  "scale": "Harmonic Minor",
+  "root": "B",
+  "tempo": 130,
+  "description": "A ragtime pianist's fingers are possessed by a sassy spirit while playing underwater during an earthquake :ocean::boom:",
+  "chords": [
+    "Bm",
+    "G7",
+    "Em7",
+    "C#m"
+  ],
+  "melody_instrument": 66,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-16"
+}
