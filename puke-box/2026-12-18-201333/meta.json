@@ -1,0 +1,16 @@
+{
+  "scale": "Maqam Kurd",
+  "root": "G",
+  "tempo": 90,
+  "description": "Echoes of a lost game reverberate through a desolate landscape :desert::skull::repeat:",
+  "chords": [
+    "Gm7",
+    "C7",
+    "Am7",
+    "Em7"
+  ],
+  "melody_instrument": 105,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-18"
+}
