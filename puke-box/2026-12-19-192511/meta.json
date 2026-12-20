@@ -1,0 +1,16 @@
+{
+  "scale": "Raga Natabhairavi",
+  "root": "C",
+  "tempo": 180,
+  "description": "As the sitar weaves a dark spell, *metaphysical warriors* clash in a mosh pit of existential dread :exploding",
+  "chords": [
+    "Cm",
+    "G7",
+    "Am",
+    "Em7"
+  ],
+  "melody_instrument": 104,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-19"
+}
