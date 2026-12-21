@@ -1,0 +1,16 @@
+{
+  "scale": "Kurdilihicazkar",
+  "root": "E",
+  "tempo": 100,
+  "description": "A mystical pipe organ summons a stormy weather inside a music box :tornado::bulb:",
+  "chords": [
+    "Em7",
+    "B7",
+    "G#m",
+    "C#m7"
+  ],
+  "melody_instrument": 71,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-20"
+}
