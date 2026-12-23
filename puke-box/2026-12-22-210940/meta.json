@@ -1,0 +1,16 @@
+{
+  "scale": "Dorian b2",
+  "root": "C#",
+  "tempo": 180,
+  "description": "As the calliope melody spirals out of control, the handpan players are possessed by an otherworldly force :man",
+  "chords": [
+    "C#m7",
+    "G7",
+    "Am7",
+    "E7"
+  ],
+  "melody_instrument": 40,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-22"
+}
