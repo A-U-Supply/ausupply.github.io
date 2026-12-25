@@ -1,0 +1,16 @@
+{
+  "scale": "Hirajoshi",
+  "root": "A",
+  "tempo": 130,
+  "description": "As mom fell off, she landed on a mariachi band playing a lunar serenade :full",
+  "chords": [
+    "Am",
+    "E7",
+    "Gbm",
+    "Dm"
+  ],
+  "melody_instrument": 66,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-24"
+}
