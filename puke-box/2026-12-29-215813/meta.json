@@ -1,0 +1,16 @@
+{
+  "scale": "Moorish",
+  "root": "F",
+  "tempo": 130,
+  "description": "As the capitalist farmer's genesis unfolded, a sitar-wielding entrepreneur emerged from a whirlwind of orchestral swells and wind chime cacophony :tornado::money",
+  "chords": [
+    "Fmaj7",
+    "G7",
+    "Am7",
+    "E7"
+  ],
+  "melody_instrument": 104,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-29"
+}
