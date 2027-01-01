@@ -1,0 +1,16 @@
+{
+  "scale": "Minor Pentatonic",
+  "root": "Ab",
+  "tempo": 180,
+  "description": "As the harp player's oven mitts caught on fire, the handpan meditation circle descended into chaotic * Inferno :exploding",
+  "chords": [
+    "Abm",
+    "Db",
+    "Gb",
+    "Eb"
+  ],
+  "melody_instrument": 46,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2026-12-31"
+}
