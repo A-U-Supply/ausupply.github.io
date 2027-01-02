@@ -1,0 +1,16 @@
+{
+  "scale": "Hexatonic (Blues Minor)",
+  "root": "Eb",
+  "tempo": 90,
+  "description": "As we ponder if we're the baddies, a theremin wails in the distance, echoing through a desolate landscape :fog::skull:",
+  "chords": [
+    "Eb7",
+    "Ab7",
+    "Bb7",
+    "Db9"
+  ],
+  "melody_instrument": 40,
+  "chord_instrument": 0,
+  "temperature": 1.2,
+  "date": "2027-01-01"
+}
